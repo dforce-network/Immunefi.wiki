@@ -26,14 +26,7 @@
 |:------ | :-------- |
 | Oracle | [0xb4de37b03f7ace98fb795572b18ae3cfae85a628](https://etherscan.io/address/0xb4de37b03f7ace98fb795572b18ae3cfae85a628) |
 
-### veDF
-| Assets | Contracts |
-|:------ | :-------- |
-| sDF | [0x41602ccf9b1F63ea1d0Ab0F0A1D2F4fd0da53f60](https://etherscan.io/address/0x41602ccf9b1F63ea1d0Ab0F0A1D2F4fd0da53f60) |
-| veDF | [0x6050B7040cF4Ae3e60c3c1A5d0367B565a1460C1](https://etherscan.io/address/0x6050B7040cF4Ae3e60c3c1A5d0367B565a1460C1) |
-| veDFManager | [0xc0d7f11455aacD225c6fd1Be7dDF0bCf93b31cb3](https://etherscan.io/address/0xc0d7f11455aacD225c6fd1Be7dDF0bCf93b31cb3) |
-
-### Staking
+### DF Staking
 | Assets | Contracts |
 |:------ | :-------- |
 | StakedDF | [0x41602ccf9b1F63ea1d0Ab0F0A1D2F4fd0da53f60](https://etherscan.io/address/0x41602ccf9b1F63ea1d0Ab0F0A1D2F4fd0da53f60) |
