@@ -21,6 +21,11 @@
 | AggregatorProxy | [0x5a8B3B8b381e735042cc6E7cD925268f9a593B01](https://etherscan.io/address/0x5a8B3B8b381e735042cc6E7cD925268f9a593B01) |
 | iMSDV2 | [0x53BF3c82f62B152800E0152DB743451849F1aFF9](https://etherscan.io/address/0x53BF3c82f62B152800E0152DB743451849F1aFF9) |
 
+### OracleV3
+| Assets | Contracts |
+|:------ | :-------- |
+| Oracle | [0xb4de37b03f7ace98fb795572b18ae3cfae85a628](https://etherscan.io/address/0xb4de37b03f7ace98fb795572b18ae3cfae85a628) |
+
 ### Staking
 | Assets | Contracts |
 |:------ | :-------- |
