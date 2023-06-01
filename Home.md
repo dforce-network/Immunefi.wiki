@@ -39,6 +39,11 @@
 | LSRFactory | [0xf56F6349B1b57E96c65a79Fc782A046F44b8f0DE](https://etherscan.io/address/0xf56F6349B1b57E96c65a79Fc782A046F44b8f0DE) |
 | LSR | [0x19456818e85d57cfc173C9CbeEA52b9df91FCc75](https://etherscan.io/address/0x19456818e85d57cfc173C9CbeEA52b9df91FCc75) |
 
+### Trade
+| Assets | Contracts |
+|:------ | :-------- |
+| Router | [0x8C3984Fb0F649c304D68DB69457DBF137D156D7a](https://etherscan.io/address/0x8C3984Fb0F649c304D68DB69457DBF137D156D7a) |
+
 ### Mining
 | Assets | Contracts |
 |:------ | :-------- |
