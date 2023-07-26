@@ -3,8 +3,6 @@
 |:------ | :-------- |
 | Controller | [0x8B53Ab2c0Df3230EA327017C91Eb909f815Ad113](https://etherscan.io/address/0x8B53Ab2c0Df3230EA327017C91Eb909f815Ad113) |
 | MSDController | [0x45677a101D70E9910C418D9426bC6c5874CE2Fd7](https://etherscan.io/address/0x45677a101D70E9910C418D9426bC6c5874CE2Fd7) |
-| PriceOracle | [0x34BAf46eA5081e3E49c29fccd8671ccc51e61E79](https://etherscan.io/address/0x34BAf46eA5081e3E49c29fccd8671ccc51e61E79) |
-| StatusOracle | [0x0965BD5C993a012C7A5f2212E0c95fD1B45e3506](https://etherscan.io/address/0x0965BD5C993a012C7A5f2212E0c95fD1B45e3506) |
 | FixedInterestModel | [0x22961D0Ba5150f97AE0F3248b4c415875cBf42d5](https://etherscan.io/address/0x22961D0Ba5150f97AE0F3248b4c415875cBf42d5) |
 | RewardDistributor | [0x8fAeF85e436a8dd85D8E636Ea22E3b90f1819564](https://etherscan.io/address/0x8fAeF85e436a8dd85D8E636Ea22E3b90f1819564) |
 | InterestRateModel | [0x8DfBF566566A8F29e86F490594Bd170162EE99fC](https://etherscan.io/address/0x8DfBF566566A8F29e86F490594Bd170162EE99fC) |
