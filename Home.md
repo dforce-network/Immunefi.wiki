@@ -16,7 +16,3 @@
 |:------ | :-------- |
 | RewardTreasury | [0x1D22AFC7dc4Bf336532dd6248d453C647CecA1B3](https://etherscan.io/address/0x1D22AFC7dc4Bf336532dd6248d453C647CecA1B3) |
 | StakingPool | [0xFe599129B3018eE3231334d02E0b869a19dB3F8b](https://etherscan.io/address/0xFe599129B3018eE3231334d02E0b869a19dB3F8b) |
-
-### Web
-- https://app.dforce.network/
-- https://dforce.network/
